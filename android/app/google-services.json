@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "778283402582",
+    "project_id": "task-app-cf01f",
+    "storage_bucket": "task-app-cf01f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:778283402582:android:9a13d6931af1ac9007c2f7",
+        "android_client_info": {
+          "package_name": "com.ceosenior.task_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9qDTe5PxDzzpwaDLAvT7SEx1Zaw7CsuY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
